@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\bin\Debug\net10.0\cs_oop06.exe
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\bin\Debug\net10.0\cs_oop06.deps.json
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\bin\Debug\net10.0\cs_oop06.runtimeconfig.json
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\bin\Debug\net10.0\cs_oop06.dll
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\bin\Debug\net10.0\cs_oop06.pdb
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.AssemblyInfoInputs.cache
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.AssemblyInfo.cs
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.dll
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\refint\cs_oop06.dll
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.pdb
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\cs_oop06.genruntimeconfig.cache
+C:\Users\User\OneDrive\Desktop\cs_hw06\cs_oop06\obj\Debug\net10.0\ref\cs_oop06.dll
